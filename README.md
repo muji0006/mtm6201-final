@@ -40,3 +40,5 @@ From this project, I learned how to:
 - Google Fonts 
 - Images from my Figma design
 
+## Figma Design link
+https://www.figma.com/site/UsZr5KkJWgURtE2HEBUrRk/High-Fidelity-Wireframes?node-id=0-1&t=XhQ1Z5t15EtznEUt-1
